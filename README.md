@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="docs/overview.svg" alt="Speed and Reaction Training — visual overview and mobile interface schematic" width="100%">
-</p>
+[![Speed & Reaction Training — visual overview and mobile interface schematic](https://raw.githubusercontent.com/amastaneh/website-speed-reaction-training/main/docs/overview.svg)](https://speed-reaction-training.vercel.app/)
 
 <h1 align="center">Speed &amp; Reaction Training</h1>
 
@@ -16,6 +14,11 @@
 </p>
 
 <p align="center">
+  <a href="https://speed-reaction-training.vercel.app/"><img alt="Visit live website" src="https://img.shields.io/badge/Live%20Website-Open%20now-168478?style=for-the-badge&amp;logo=vercel"></a>
+</p>
+
+<p align="center">
+  <a href="https://speed-reaction-training.vercel.app/v3"><strong>Open mobile guide</strong></a> ·
   <a href="#editions">Explore editions</a> ·
   <a href="#curriculum">Curriculum</a> ·
   <a href="#quick-start">Quick start</a> ·
@@ -39,11 +42,11 @@ The latest edition is optimized for field use: consult the session plan, jump to
 
 | Edition | Best for | Scope | Source |
 | --- | --- | --- | --- |
-| **V3 · Mobile Field Guide** | Coaching on a phone | 90 min · 8 drills · quick navigation · collapsible notes | [Open HTML](speed-coaching-v3.html) |
-| **V2 · Complete Workshop** | Detailed preparation and instruction | 90 min · theory, coaching scripts, practical work, assessment | [Open HTML](speed-coaching-v2.html) |
-| **V1 · Introduction** | Short learning sessions | 30 min · 6 drills · browser reaction test and ruler-drop calculator | [Open HTML](speed-coaching.html) |
+| **V3 · Mobile Field Guide** | Coaching on a phone | 90 min · 8 drills · quick navigation · collapsible notes | [Live V3](https://speed-reaction-training.vercel.app/v3) · [Source](speed-coaching-v3.html) |
+| **V2 · Complete Workshop** | Detailed preparation and instruction | 90 min · theory, coaching scripts, practical work, assessment | [Live V2](https://speed-reaction-training.vercel.app/v2) · [Source](speed-coaching-v2.html) |
+| **V1 · Introduction** | Short learning sessions | 30 min · 6 drills · browser reaction test and ruler-drop calculator | [Live V1](https://speed-reaction-training.vercel.app/v1) · [Source](speed-coaching.html) |
 
-V3 is the recommended edition for mobile use. V1 and V2 are retained as independent historical editions. GitHub links above open the source files; use a local server or a deployed website for the rendered experience.
+V3 is the recommended edition for mobile use. V1 and V2 are retained as independent historical editions. Live links open the hosted editions; source links open the original HTML files in GitHub.
 
 ## Curriculum
 
@@ -79,10 +82,10 @@ The extended editions include coaching cues, progression, recovery, assessment a
 ## Design & architecture
 
 - **Mobile first:** Persian RTL typography, responsive layouts and quick-access navigation in V3.
-- **Self-contained:** each edition is an independent HTML document with inline styles.
+- **Self-contained:** each edition is an independent HTML document with inline styles and a shared, hosted typography stylesheet.
 - **Progressive simplicity:** V2 and V3 use native HTML interaction rather than JavaScript; V1 includes small browser-based assessment tools.
 - **Static hosting:** no backend, database, authentication, package manager or compilation step.
-- **Offline reading:** download an HTML edition and open it locally; external scientific references require connectivity.
+- **Offline reading:** download an HTML edition and open it locally; the hosted Vazirmatn font and external scientific references require connectivity; system font fallbacks remain available.
 
 ```mermaid
 flowchart TD
@@ -105,6 +108,11 @@ website-speed-reaction-training/
 ├── speed-coaching-v3.html      # V3 · mobile field guide
 ├── docs/
 │   └── overview.svg            # Documentation artwork
+├── assets/
+│   ├── typography.css          # Hosted Vazirmatn web font
+│   └── favicon.svg             # Site identity
+├── robots.txt                  # Crawler directives
+├── sitemap.xml                 # Canonical public routes
 ├── vercel.json                 # Static deployment and route aliases
 ├── CHANGELOG.md                # Edition history
 ├── .gitignore
@@ -138,7 +146,7 @@ Import the GitHub repository into Vercel and select **Other** as the framework p
 | `/v2` | Complete workshop |
 | `/v3` | Mobile field guide |
 
-The aliases are configured in [vercel.json](vercel.json). A live production URL can be added here after deployment.
+The aliases are configured in [vercel.json](vercel.json). Production: [https://speed-reaction-training.vercel.app](https://speed-reaction-training.vercel.app/).
 
 ## Scientific references & responsible use
 
@@ -170,15 +178,16 @@ This repository is public. No explicit reuse license has been added; public visi
 <h3>نسخه‌های آموزشی</h3>
 
 <ul>
-<li><a href="speed-coaching-v3.html"><strong>نسخه سوم:</strong></a> راهنمای همراه مربی، بهینه‌شده برای موبایل، با دسترسی سریع به تمرین‌ها و متن پیشنهادی ارائه.</li>
-<li><a href="speed-coaching-v2.html"><strong>نسخه دوم:</strong></a> کارگاه کامل ۹۰ دقیقه‌ای شامل مباحث نظری و هشت تمرین عملی.</li>
-<li><a href="speed-coaching.html"><strong>نسخه اول:</strong></a> آموزش مقدماتی ۳۰ دقیقه‌ای همراه با شش تمرین و ابزارهای تعاملی سنجش.</li>
+<li><a href="https://speed-reaction-training.vercel.app/v3"><strong>نسخه سوم:</strong></a> راهنمای همراه مربی، بهینه‌شده برای موبایل، با دسترسی سریع به تمرین‌ها و متن پیشنهادی ارائه.</li>
+<li><a href="https://speed-reaction-training.vercel.app/v2"><strong>نسخه دوم:</strong></a> کارگاه کامل ۹۰ دقیقه‌ای شامل مباحث نظری و هشت تمرین عملی.</li>
+<li><a href="https://speed-reaction-training.vercel.app/v1"><strong>نسخه اول:</strong></a> آموزش مقدماتی ۳۰ دقیقه‌ای همراه با شش تمرین و ابزارهای تعاملی سنجش.</li>
 </ul>
 
 <h3>ساختار کارگاه</h3>
 <p>۱۵ دقیقه سرعت عمل، ۱۵ دقیقه سرعت عکس‌العمل و ۶۰ دقیقه تمرین عملی شامل گرم‌کردن، تمرین‌ها، ارزیابی و سردکردن.</p>
 
 <h3>نحوه استفاده</h3>
+<p><a href="https://speed-reaction-training.vercel.app/"><strong>ورود به وب‌سایت آموزشی</strong></a> · <a href="https://speed-reaction-training.vercel.app/v3">نسخه ویژه موبایل</a></p>
 <p>فایل HTML موردنظر را دریافت و در مرورگر باز کنید یا پروژه را روی Vercel منتشر کنید. نیازی به نصب نرم‌افزار، پایگاه داده یا فرایند ساخت نیست. نسخه سوم برای استفاده در سالن ورزشی و نمایشگر موبایل پیشنهاد می‌شود.</p>
 
 <p><strong>نکته:</strong> تمرین‌ها را متناسب با توانایی افراد و شرایط محیط اجرا کنید. منابع علمی در انتهای نسخه‌های آموزشی درج شده‌اند.</p>
