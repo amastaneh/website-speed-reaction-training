@@ -1,4 +1,6 @@
-[![Speed & Reaction Training — visual overview and mobile interface schematic](docs/overview.svg)](https://speed-reaction-training.vercel.app/)
+[![Speed & Reaction Training — visual overview and mobile interface schematic](<img width="1120" height="540" alt="image" src="https://github.com/user-attachments/assets/e67f7d0a-b906-403f-be54-2c4699fe4a2a" />)](https://speed-reaction-training.vercel.app/)
+
+<img width="1120" height="540" alt="image" src="https://github.com/user-attachments/assets/e67f7d0a-b906-403f-be54-2c4699fe4a2a" />
 
 <h1 align="center">Speed &amp; Reaction Training</h1>
 
