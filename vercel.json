@@ -1,0 +1,19 @@
+{
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "rewrites": [
+    {
+      "source": "/v1",
+      "destination": "/speed-coaching.html"
+    },
+    {
+      "source": "/v2",
+      "destination": "/speed-coaching-v2.html"
+    },
+    {
+      "source": "/v3",
+      "destination": "/speed-coaching-v3.html"
+    }
+  ]
+}
