@@ -1,4 +1,4 @@
-[![Speed & Reaction Training — visual overview and mobile interface schematic](https://raw.githubusercontent.com/amastaneh/website-speed-reaction-training/main/docs/overview.svg)](https://speed-reaction-training.vercel.app/)
+[![Speed & Reaction Training — visual overview and mobile interface schematic](docs/overview.svg)](https://speed-reaction-training.vercel.app/)
 
 <h1 align="center">Speed &amp; Reaction Training</h1>
 
